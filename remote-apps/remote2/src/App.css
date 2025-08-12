@@ -1,0 +1,177 @@
+.remote2-app {
+  padding: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+  color: white;
+  border-radius: 12px;
+}
+
+.app-header h2 {
+  margin: 0 0 0.5rem 0;
+  font-size: 2rem;
+}
+
+.app-header p {
+  margin: 0;
+  opacity: 0.9;
+}
+
+.app-content {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.clock-section,
+.weather-section,
+.notes-section {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.clock-section h3,
+.weather-section h3,
+.notes-section h3 {
+  margin-top: 0;
+  color: #495057;
+  text-align: center;
+}
+
+.clock {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.time {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #007bff;
+  margin-bottom: 0.5rem;
+}
+
+.date {
+  font-size: 1.1rem;
+  color: #6c757d;
+}
+
+.weather-info {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.weather-main {
+  margin-bottom: 1rem;
+}
+
+.temperature {
+  display: block;
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #ff6b6b;
+  margin-bottom: 0.5rem;
+}
+
+.condition {
+  font-size: 1.2rem;
+  color: #495057;
+}
+
+.weather-details {
+  margin-bottom: 1rem;
+  color: #6c757d;
+}
+
+.update-weather-btn {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.2s;
+}
+
+.update-weather-btn:hover {
+  background: #218838;
+}
+
+.add-note-btn {
+  width: 100%;
+  background: #17a2b8;
+  color: white;
+  border: none;
+  padding: 0.75rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  transition: background-color 0.2s;
+}
+
+.add-note-btn:hover {
+  background: #138496;
+}
+
+.notes-list {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.note-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 0.75rem;
+  margin-bottom: 0.5rem;
+  background: #f8f9fa;
+  border-radius: 6px;
+  border-left: 4px solid #17a2b8;
+}
+
+.note-content {
+  flex: 1;
+}
+
+.note-content p {
+  margin: 0 0 0.25rem 0;
+  color: #495057;
+}
+
+.note-content small {
+  color: #6c757d;
+  font-size: 0.875rem;
+}
+
+.delete-note-btn {
+  background: #dc3545;
+  color: white;
+  border: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1rem;
+  line-height: 1;
+  margin-left: 0.5rem;
+  transition: background-color 0.2s;
+}
+
+.delete-note-btn:hover {
+  background: #c82333;
+}
+
+@media (max-width: 768px) {
+  .app-content {
+    grid-template-columns: 1fr;
+  }
+}

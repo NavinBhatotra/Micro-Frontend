@@ -1,0 +1,30 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+.features {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-top: 1rem;
+}
+
+.features h3 {
+  color: #495057;
+  margin-top: 0;
+}
+
+.features ul {
+  color: #6c757d;
+  line-height: 1.6;
+}
+
+.features li {
+  margin-bottom: 0.5rem;
+}

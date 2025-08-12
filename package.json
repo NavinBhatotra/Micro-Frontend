@@ -1,0 +1,25 @@
+{
+  "name": "micro-frontend-architecture",
+  "version": "1.0.0",
+  "description": "A micro frontend architecture using React.js and Module Federation",
+  "private": true,
+  "workspaces": [
+    "shell",
+    "remote-apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:shell\" \"npm run dev:remote1\" \"npm run dev:remote2\"",
+    "dev:shell": "cd shell && npm run dev",
+    "dev:remote1": "cd remote-apps/remote1 && npm run dev",
+    "dev:remote2": "cd remote-apps/remote2 && npm run dev",
+    "build": "npm run build:shell && npm run build:remote1 && npm run build:remote2",
+    "build:shell": "cd shell && npm run build",
+    "build:remote1": "cd remote-apps/remote1 && npm run build",
+    "build:remote2": "cd remote-apps/remote2 && npm run build",
+    "start": "cd shell && npm run start",
+    "install:all": "npm install && cd shell && npm install && cd ../remote-apps/remote1 && npm install && cd ../remote2 && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
